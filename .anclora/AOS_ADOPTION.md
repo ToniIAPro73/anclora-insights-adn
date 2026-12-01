@@ -52,7 +52,6 @@ Declaración de adopción AOS para `anclora-insights-adn`.
 - CAVEMAN_OVERRIDE_MODEL_ADOPTED=true
 
 - AUTHORITY=anclora-governance
-- WORKSPACE_POLICY_STATUS=DEPRECATED_COMPATIBILITY_PROJECTION (ANCLORA_WORKSPACE_AGENT_POLICY.md; not an authority)
 
 
 
